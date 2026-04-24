@@ -1,0 +1,73 @@
+export const players = [
+  {
+    id: 1,
+    name: "Kylian Mbappe©",
+    team: "Real Madrid",
+    nationality: "France",
+    JerseyNumber: 9,
+    rate: 3,
+    age: 27,
+    sport: "Football",
+    image:
+      "https://cdn.britannica.com/39/239139-050-49A950D1/French-soccer-player-Kylian-Mbappe-FIFA-World-Cup-December-10-2022.jpg",
+  },
+  {
+    id: 2,
+    name: "Erling Haaland",
+    team: "Manchester City",
+    nationality: "Norway",
+    JerseyNumber: 9,
+    age: 25,
+    rate: 4,
+    sport: "Football",
+    image:
+      "https://cdn.verticalvideo.premierleaguedigital.com/games/6a9c15755566cb2f407829fb3637de52/6861c34cd04cc7c4b5aea139_VerticalTwoByThree_58803bfa-e155-40f6-b6db-c6c92ff7fddd.jpg",
+  },
+  {
+    id: 3,
+    name: "Lionel Messi",
+    team: "Inter Miami",
+    nationality: "Argentina",
+    JerseyNumber: 10,
+    age: 38,
+    rate: 5,
+    sport: "Football",
+    image:
+      "https://static01.nyt.com/images/2019/04/16/sports/16onsoccerweb-2/merlin_153612873_5bb119b9-8972-4087-b4fd-371cab8c5ba2-articleLarge.jpg?quality=75&auto=webp&disable=upscale",
+  },
+  {
+    id: 4,
+    name: "Kevin De Bruyne",
+    team: "Manchester City",
+    nationality: "Belgium",
+    JerseyNumber: 17,
+    age: 35,
+    rate: 4,
+    sport: "Football",
+    image:
+      "https://media.zenfs.com/en/the_independent_635/d8ab26960343774c4e431e0bfd7c1d14",
+  },
+  {
+    id: 5,
+    name: "Cristiano Ronaldo",
+    team: "Real Madrid",
+    nationality: "Portugal",
+    JerseyNumber: 7,
+    age: 40,
+    sport: "Football",
+    rate: 5,
+    image: "https://rare-gallery.com/thumbs/582290-cristiano-ronaldo.jpg",
+  },
+  {
+    id: 6,
+    name: "Lamine Yamal",
+    team: "Barcelone",
+    nationality: "Espagne",
+    JerseyNumber: 10,
+    age: 19,
+    sport: "Football",
+    rate: 4,
+    image:
+      "https://www.shutterstock.com/editorial/image-editorial/M7T3Qe5eO4DdEf20MjcwNzQ=/lamine-yamal-fc-barcelona-celebrates-his-goal-550nw-14837689ay.jpg",
+  },
+];
